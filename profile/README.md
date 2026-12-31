@@ -1,0 +1,23 @@
+# Pandion Data
+
+We build software that helps organizations make sense of complex healthcare data.
+
+Our work focuses on reproducible calculations, transparent methodologies, and results that people can independently verify.
+
+### SafePricer
+
+[SafePricer](https://safepricer.com) calculates Medicare pricing benchmarks for institutional and professional claims using official CMS payment methodologies and published payment data.
+
+Available in early access through our web application and API.
+
+### Developer resources
+
+- [API documentation](https://safepricer.com/api/docs/)
+- [Price your first claim](https://safepricer.com/docs/quickstart/)
+- [Worked examples](https://safepricer.com/examples/)
+
+### Company
+
+[Website](https://pandiondata.com) · [About us](https://pandiondata.com/about/) · [Contact](https://pandiondata.com/contact/)
+
+*Pandion Data, LLC is independent of Medicare and the Centers for Medicare & Medicaid Services.*
